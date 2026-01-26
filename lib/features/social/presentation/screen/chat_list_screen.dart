@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 
 class ChatListScreen extends StatefulWidget{
+  const ChatListScreen({super.key});
   @override
   State<StatefulWidget> createState() => _ChatListState();
 
