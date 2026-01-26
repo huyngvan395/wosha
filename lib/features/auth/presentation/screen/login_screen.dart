@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:wosha/core/constants/app_colors.dart';
 import 'package:wosha/features/auth/presentation/widgets/social_button.dart';
@@ -13,10 +12,16 @@ class LoginScreen extends StatefulWidget {
 }
 
 class _LoginScreenState extends State<LoginScreen>{
+
+
   @override
   Widget build(BuildContext context) {
     return(
-      Scaffold()
+      Scaffold(
+        body: Text(
+          "Login Screen"
+        ),
+      )
     );
   }
 }
